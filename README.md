@@ -108,14 +108,14 @@ I currently oversee the development, maintenance, and technical optimization for
 
 * **BSc in Computer Science & Engineering (Major in Software Engineering)** <br>
   American International University-Bangladesh (AIUB) · `2019 - 2026` <br>
-  *Total Credits Earned: 148.00 | Capstone Thesis: Grade 'A' (3.75/4.00)*
+  *Total Credits Earned: 148.00 | Capstone Thesis: AI-Driven Mental Health Detection (Lead Author)*
 
 * **IELTS Academic (Official C1 Advanced)** <br>
   *Overall Score: 7.0 (CEFR Level C1) | Listening: 9.0 (Expert User), Reading: 6.5, Writing: 6.5, Speaking: 6.5* <br>
   *TRF Number: 26BD512981JOYJ050A*
 
 * **Higher Secondary Certificate (HSC) & Secondary School Certificate (SSC)** <br>
-  Milestone College, Dhaka · *SSC: GPA 5.00 / 5.00 (A+) | HSC: Science*
+  Milestone College, Dhaka · *Science Group (HSC & SSC)*
 
 ---
 
