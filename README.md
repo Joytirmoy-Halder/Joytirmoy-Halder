@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Joytirmoy Halder Joyti 👋</h1>
   <h3>Software Engineer &amp; Web Systems Specialist · Applied Machine Learning Researcher</h3>
-  <p>Engineering high-performance enterprise commerce, custom back-office operations, and applied AI systems.</p>
+  <p>Engineering high-performance web systems, full-stack TypeScript SaaS, enterprise commerce, and applied AI systems.</p>
 
   <p>
     <a href="https://joytirmoy-halder.github.io/Portfolio/"><img src="https://img.shields.io/badge/Live_Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Live Portfolio"/></a>
@@ -18,6 +18,7 @@
 
 Software Engineer and Computer Science graduate from AIUB (Major in Software Engineering). I specialize in architecting high-throughput web systems, custom micro-engines, database optimization, and applied Machine Learning models.
 
+* 🔧 **Full-Stack TypeScript SaaS (current focus):** Production bug fixing and performance work on a TypeScript monorepo: NestJS API, Next.js dashboard, Prisma and PostgreSQL. Root cause first, then a small, tested fix shipped through code review and a merge queue.
 * 💻 **Web Systems & Performance:** Senior web engineering experience owning deployment, hosting, Core Web Vitals, and technical SEO pipelines across 14+ live production environments. Experienced in custom PHP micro-engines, Laravel 12 back-office systems, and zero-bloat front-ends.
 * 🧠 **Applied AI & Machine Learning:** Authored primary empirical research in clinical mental health classification (Grade 'A' / 3.75), engineering tuned XGBoost pipelines achieving 93.62% test accuracy. Experienced in CVAT computer vision annotation pipelines for model training data.
 * 🚀 **Full-Stack & Systems Architecture:** Built production bilingual platforms (English and Arabic) with dynamic RTL/LTR layouts for international clients (Afra Trading Company in Riyadh, Saudi Arabia) using Laravel 12, Filament 3, Tailwind CSS, and Alpine.js.
@@ -28,6 +29,9 @@ Software Engineer and Computer Science graduate from AIUB (Major in Software Eng
 ## 🛠️ Tech Stack & Tools
 
 **Languages & Frameworks**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP_8+-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -39,6 +43,9 @@ Software Engineer and Computer Science graduate from AIUB (Major in Software Eng
 ![WordPress](https://img.shields.io/badge/WordPress_Core-117AC9?style=for-the-badge&logo=WordPress&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce_Architecture-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament_3-F59E0B?style=for-the-badge&logo=filament&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor_Widgets-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL_Tuning-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
@@ -51,6 +58,7 @@ Software Engineer and Computer Science graduate from AIUB (Major in Software Eng
 **Performance & DevOps**<br>
 ![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals_(Sub--2s_LCP)-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)
 ![Technical SEO](https://img.shields.io/badge/Technical_SEO-4285F4?style=for-the-badge&logo=googlesearchconsole&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest_Testing-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Git](https://img.shields.io/badge/Git_Pipelines-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux_Ubuntu-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
@@ -77,6 +85,8 @@ I currently oversee the development, maintenance, and technical optimization for
 * Engineer and maintain 13+ corporate and WooCommerce properties with custom themes, hand-written PHP/JS modules, and zero-bloat front-end architectures.
 * Own hosting, deployment, uptime, Core Web Vitals, and technical SEO pipelines across the full portfolio, achieving sub-2-second LCP and 90+ PageSpeed scores.
 * Design and ship production plugins for loyalty rewards, B2B quoting, affiliate tracking, and security hardening; resolve complex database query bottlenecks and TTFB latency.
+* Since December 2026, also fix production bugs on the company's TypeScript SaaS platform (NestJS, Next.js, Prisma, PostgreSQL).
+* Way of working: find the root cause first, write it up for the team, then ship a small fix with unit, database and HTTP tests through code review and a merge queue.
 
 <br>
 
@@ -100,6 +110,10 @@ I currently oversee the development, maintenance, and technical optimization for
 * **[AI-Driven Mental Health Detection Pipeline](https://github.com/Joytirmoy-Halder/student-mental-health-ai-detection):** Capstone research conferred Grade 'A' (3.75/4.00). Benchmarked 7 algorithms across 466 primary empirical respondents. Tuned XGBoost model achieved 93.62% classification accuracy, 93.80% precision, and 93.47% F1 score.
 * **[WebP-OptiMax](https://github.com/Joytirmoy-Halder/WebP-OptiMax):** High-performance desktop and CLI multi-threaded image optimization engine converting bulk assets to WebP/AVIF with automated fallback generation.
 * **[WooCommerce Cart Fragment Cacher](https://github.com/Joytirmoy-Halder/WooCommerce-Cart-Fragment-Cacher):** High-performance AJAX interceptor caching cart fragment payloads to slash WooCommerce TTFB latency.
+* **[FlowSMTP](https://github.com/Joytirmoy-Halder/flow-smtp):** WordPress SMTP plugin with email logging, failed-email tracking and resend, and a built-in test email system.
+* **[WooCommerce Product Audit Logger](https://github.com/Joytirmoy-Halder/WooCommerce-Product-Audit-Logger):** Full change history for every product: who changed it, when, and exactly what, including trash and permanent deletes.
+* **[Elementor DOM Flattener](https://github.com/Joytirmoy-Halder/Elementor-DOM-Flattener)** and **[Local Font Preloader](https://github.com/Joytirmoy-Halder/Local-Font-Preloader):** Core Web Vitals plugins that strip redundant Elementor wrappers and serve Google Fonts locally (faster and GDPR-friendly).
+* **[Client Logo Marquee](https://github.com/Joytirmoy-Halder/client-logo-marquee-by-j):** GPU-accelerated Elementor logo marquee widget with no jQuery, no carousel library and no per-frame JavaScript.
 * **[WooCommerce B2B Quoting Engine](https://github.com/Joytirmoy-Halder/WooCommerce-B2B-Quoting-Engine-v1.2.0):** Custom enterprise module converting checkout pipelines into dynamic RFQ workflows with custom pricing tables.
 
 ---
