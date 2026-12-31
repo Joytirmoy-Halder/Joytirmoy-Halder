@@ -136,7 +136,7 @@ I currently oversee the development, maintenance, and technical optimization for
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="assets/github-stats-v2.svg" width="100%" alt="Joytirmoy Halder Joyti: 19 public repositories, 104 commits, 132 contributions, 12 stars, 8 shipped plugins, 14 live domains." />
+  <img src="assets/github-stats-v2.svg" width="100%" alt="Joytirmoy Halder Joyti: 24 public repositories, 255 commits, 715 contributions, 12 stars, 13 shipped plugins, 14 live domains." />
 </div>
 
 <div align="center">
